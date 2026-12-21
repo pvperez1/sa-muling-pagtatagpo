@@ -20,21 +20,21 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: CollectionBuilder-GH 
+title: Sa Muling Pagtatagpo 
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: a template for creating simple digital exhibits
+tagline: Para sa mga Desaparecidos
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-GH is a template for creating small digital collection exhibits on GitHub Pages designed for teaching digital library skills"
+description: "Ang Desaparecidos ay salitang Espanyol na nangangahulugang “mga nawawala.” Sa konteksto ng Pilipinas, tumutukoy ito sa mga taong sapilitang dinukot o pinawala at hindi na muling natagpuan. Kilala rin ito bilang enforced disappearance, isang malubhang paglabag sa karapatang pantao kung saan nawawalan ng kalayaan ang isang tao at itinatago ang impormasyon tungkol sa kanyang kinaroroonan."
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: Karapatan
 
 ##########
 # COLLECTION SETTINGS
 #
 # Set the metadata for your collection (the name of the csv file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: demo-metadata
+metadata: metadata
 
 ##########
 # Site/Organization Branding 
